@@ -8,6 +8,6 @@ document.getElementById('btn').addEventListener('click', function () {
     var final = p - descuento;
 
     // 3. mostrar mensajes
-    document.getElementById('mensaje1').textContent = 'Nuevo precio Q ' + final;
-    document.getElementById('mensaje2').textContent = 'Descuento aplicado Q ' + descuento;
+    document.getElementById('resultado1').textContent = 'Nuevo precio Q ' + final;
+    document.getElementById('resultado2').textContent = 'Descuento aplicado Q ' + descuento;
 });
