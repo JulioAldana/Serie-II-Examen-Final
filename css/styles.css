@@ -1,0 +1,19 @@
+body {
+    background: darkolivegreen;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#btn {
+    background: green;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#mensaje1, #mensaje2 {
+    margin-top: 12px;
+    font-size: 18px;
+}
